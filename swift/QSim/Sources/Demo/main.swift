@@ -5,7 +5,7 @@ import QSim
 var rng = SplitMix64(seed: 21)
 
 func show(_ title: String, _ counts: [String: Int]) {
-    let sorted = counts.sorted { $0.value > $1.value }.map { "\($0.key): \($0.value)" }
+    let sorted = counts.sorted { ($0.value, $1.key) > ($1.value, $0.key) }.map { "\($0.key): \($0.value)" }
     print(title, sorted.joined(separator: ", "))
 }
 
