@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Если вы используете этот код, ссылайтесь, пожалуйста, на книгу."
+type: software
+title: "Не быстрее, а иначе — код к книге"
+abstract: "Примеры на Python и Qiskit и квантовый симулятор на Swift из книги «Не быстрее, а иначе»."
+authors:
+  - family-names: "Сапунов"
+    given-names: "Андрей"
+repository-code: "https://github.com/asaptf/quantum-book-code-ru"
+license: MIT
+date-released: 2026-12-02
+keywords:
+  - квантовые вычисления
+  - quantum computing
+  - Qiskit
+  - Swift
+preferred-citation:
+  type: book
+  title: "Не быстрее, а иначе. Как на самом деле работает квантовый компьютер и когда он вам (не) нужен"
+  authors:
+    - family-names: "Сапунов"
+      given-names: "Андрей"
+  year: 2026
+  languages:
+    - ru
