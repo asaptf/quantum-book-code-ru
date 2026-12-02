@@ -84,10 +84,13 @@ def load_hardware() -> dict | None:
               "(для запуска на железе: --hardware)\n")
         return None
     hw = json.loads(DATA.read_text())
+    # Поменяли N (упражнение в конце главы): старый опыт с железом не подходит
+    if any(len(next(iter(c))) != qc.num_qubits for c, qc in zip(hw["counts"], CIRCUITS)):
+        print("data/ch16_hardware.json снят для другого N: показываю только симуляторы\n")
+        return None
     # Сохранённый опыт должен соответствовать текущим схемам, иначе сравнение бессмысленно
     assert len(hw["counts"]) == len(CIRCUITS), "в файле другой набор схем"
     assert all(sum(c.values()) == SHOTS for c in hw["counts"]), "в файле другое число шотов"
-    assert all(len(next(iter(c))) == qc.num_qubits for c, qc in zip(hw["counts"], CIRCUITS))
     return hw
 
 

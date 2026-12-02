@@ -49,7 +49,7 @@ print(f"энергия Хартри–Фока (θ = 0):     {energy([0.0]):.6f}
 # --- Вариационный цикл: классический оптимизатор крутит ручку -------------
 calls.clear()
 res = minimize(energy, x0=[0.5], method="COBYLA", options={"maxiter": 60})
-print(f"VQE: θ = {res.x[0]:.4f}, энергия {res.fun:.6f} Ha за {len(calls)} вызовов")
+print(f"VQE: θ = {res.x[0]:.4f}, энергия {res.fun:.6f} Ha, вызовов: {len(calls)}")
 print(f"ошибка VQE: {abs(res.fun - exact) * 1000:.4f} мГа (химическая точность — 1.6 мГа)")
 print(f"с отталкиванием ядер: {res.fun + NUCLEAR_REPULSION:.6f} Ha")
 print("первые шаги оптимизатора:", ", ".join(f"{e:.4f}" for e in calls[:6]))

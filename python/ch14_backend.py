@@ -28,7 +28,7 @@ def stats(name):
 
 for name, label in [("sx", "однокубитный √X"), ("cz", "двухкубитный CZ"), ("measure", "измерение")]:
     err, ns = stats(name)
-    print(f"{label:>16}: ошибка {err:.2%}, длительность {ns:,.0f} нс")
+    print(f"{label:>16}: ошибка {err:.2%}, длительность {format(ns, ',.0f').replace(',', ' ')} нс")
 
 # Пары кубитов, между которыми есть CZ: связи только с соседями
 pairs = {tuple(sorted(q)) for q in target["cz"]}
@@ -36,6 +36,6 @@ print(f"пар с прямой связью: {len(pairs)} из {backend.num_qubi
 
 # Что ограничивает глубину схемы: время жизни или ошибки?
 cz_err, cz_ns = stats("cz")
-print(f"CZ, которые успели бы уложиться в T2: ~{t2 * 1000 / cz_ns:,.0f}")
+print(f"CZ, которые успели бы уложиться в T2: ~{format(t2 * 1000 / cz_ns, ',.0f').replace(',', ' ')}")
 for n in (10, 100, 300, 1000):
     print(f"  {n:>4} CZ подряд без единой ошибки: {(1 - cz_err) ** n:.1%}")

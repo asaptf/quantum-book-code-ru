@@ -54,4 +54,4 @@ for phi, t in [(5 / 16, 4), (1 / 3, 5)]:
     counts = phase_estimation(phi, t)
     top = list(counts.items())[:3]
     shown = ", ".join(f"{k} → {int(k, 2)}/{2 ** t} = {int(k, 2) / 2 ** t:.4f} ({v})" for k, v in top)
-    print(f"φ = {phi:.4f}, {t} битов: {shown}")
+    print(f"φ = {phi:.4f}, t = {t}: {shown}")
