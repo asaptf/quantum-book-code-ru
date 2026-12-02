@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Swift
+.build/
+
+# Секреты: API-ключ IBM не должен попасть в репозиторий
+.env
+
+.DS_Store
