@@ -63,3 +63,9 @@ swift run -c release IBM --dry-run   # клиент IBM из Главы 22, бе
 | 19. Карта применимости | `python/ch19_crossover.py` |
 | 21. Пишем квантовый симулятор на Swift | `swift/QSim/Sources/QSim/QSim.swift`, `Sources/Demo` |
 | 22. Swift и настоящее железо | `swift/QSim/Sources/QSim/Circuit.swift`, `Sources/IBM`, `python/data/ch22_swift_ibm.json` |
+
+## Лицензия
+
+Код распространяется по лицензии [MIT](LICENSE): берите в свои проекты, меняйте и
+распространяйте, сохранив строку с авторскими правами. Лицензия относится только к коду;
+текст книги и иллюстрации под неё не подпадают.
