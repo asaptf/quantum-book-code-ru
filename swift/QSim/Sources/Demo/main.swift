@@ -67,6 +67,6 @@ for n in [10, 16, 20, 24] {
     for q in 0..<n { big.h(q) }
     let ms = Date().timeIntervalSince(start) * 1000
     let kb = Double(16 << n) / 1024
-    let size = kb < 1024 ? "\(Int(kb)) КБ" : "\(Int(kb / 1024)) МБ"
+    let size = kb < 1024 ? "\(Int(kb)) КиБ" : "\(Int(kb / 1024)) МиБ"
     print("n = \(n): \(1 << n) амплитуд, \(size), слой H за \(String(format: "%.1f", ms)) мс")
 }
