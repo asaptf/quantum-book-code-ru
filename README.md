@@ -13,6 +13,8 @@
 
 <p align="center"><b>Русский</b> · <a href="https://github.com/asaptf/quantum-book-code-en">English</a> · <a href="https://github.com/asaptf/quantum-book-code-es">Español</a></p>
 
+<p align="center"><b>Книга:</b> <a href="https://play.google.com/store/books/details?id=DDI3EgAAQBAJ">по-русски в Google Play Книгах</a> · <a href="https://www.amazon.com/dp/B0HTKGCNWL">по-английски на Amazon</a></p>
+
 Примеры из книги «Не быстрее, а иначе. Как на самом деле работает квантовый компьютер и
 когда он вам (не) нужен». Книга для программистов, которые хотят разобраться сами: как
 устроена машина, которая хранит вектор комплексных чисел и умножает его на матрицы, почему
